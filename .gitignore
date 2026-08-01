@@ -1,0 +1,56 @@
+﻿# Virtual environments
+venv/
+.venv/
+venv-py314-backup/
+
+# Python cache and packaging
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local command-line tools
+tools/
+
+# Large biological inputs and intermediates
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Runtime logs
+outputs/logs/
+*.log
+
+# Tool-generated intermediate files
+*.ckp.gz
+*.model.gz
+*.mldist
+*.splits.nex
+*.uniqueseq.phy
+*.boottrees
+*.bionj
+*.varsites.phy
+
+# Archives and local databases
+*.zip
+*.gz
+*.db
+*.sqlite
+*.sqlite3
+
+# Preserve the reproducible directory structure
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/interim/sequences/.gitkeep
+!data/interim/alignments/.gitkeep
+!data/processed/.gitkeep

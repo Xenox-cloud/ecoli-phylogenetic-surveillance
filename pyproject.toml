@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecoli-phylogenetic-surveillance"
+version = "0.1.0"
+description = "A reproducible core-SNP phylogenetic surveillance pipeline for public Escherichia coli genomes"
+requires-python = ">=3.12"
+dependencies = [
+    "biopython==1.85",
+    "matplotlib==3.10.3",
+    "pandas==2.3.1",
+    "PyYAML==6.0.2",
+    "seaborn==0.13.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
